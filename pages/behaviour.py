@@ -8,7 +8,10 @@ st.title("Behavioral & Cultural Fit Analysis")
 if "report" not in st.session_state:
     st.error("Please run an analysis first from the main app.")
 else:
-    report = st.session_state["report"].get("behavioral_analysis", {})
+    report = st.session_state.get("report", {}).get("behavioral_analysis", {})
+    if not report:
+        st.warning("No behavioral analysis found. Please run the assessment first.")
+        st.stop()
 
     if not report:
         st.warning("No behavioral analysis available.")
