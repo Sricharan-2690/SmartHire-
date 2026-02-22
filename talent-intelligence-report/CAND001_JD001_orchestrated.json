@@ -1,0 +1,599 @@
+{
+  "person_id": "CAND001",
+  "job_id": "JD001",
+  "job_info": {
+    "job_id": "JD001",
+    "title": "AI/ML Intern",
+    "department": "AI & Machine Learning",
+    "experience_required_years": 0,
+    "education": [
+      "B.Tech in Computer Science",
+      "B.Sc in Data Science"
+    ],
+    "skills_required": [
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn"
+    ],
+    "preferred_skills": [
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "Data Visualization"
+    ],
+    "job_description": "Internship to assist in building ML pipelines, developing predictive models, and performing data analysis.",
+    "responsibilities": [
+      "Assist in data preprocessing and feature engineering",
+      "Build and evaluate machine learning models",
+      "Collaborate with senior ML engineers on research and development tasks"
+    ],
+    "location": "Remote / Hybrid"
+  },
+  "tir": {
+    "person_id": "CAND001",
+    "job_id": "JD001",
+    "profile": {
+      "name": "K V Jaya Harsha",
+      "email": "k.v.jaya.harsha@example.com",
+      "social_profiles": {
+        "linkedin": "https://linkedin.com/in/kvjharsha",
+        "github": "https://github.com/kvj-harsha",
+        "leetcode": "https://leetcode.com/u/cs23b1034"
+      }
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science",
+        "institution": "Indian Institute of Information Technology, Raichur",
+        "year_of_graduation": 2027,
+        "cgpa": 7.5
+      }
+    ],
+    "YOE": null,
+    "work_history": [
+      {
+        "company": "Viswam.AI",
+        "role": "AI Developer Intern",
+        "start_date": "May-2025",
+        "YOE": "0.4",
+        "end_date": "August-2025",
+        "responsibilities": [
+          "Fine-tuned a domain-specific LLM on Indic language datasets using distributed compute clusters (Unix-based); improved inference throughput by 27% via quantization-aware training and caching strategies.",
+          "Open-sourced a task-oriented conversational assistant built on Hugging Face Transformers; incorporated advanced prompt engineering with custom personas, fallback handling, and dialogue flow modeling.",
+          "Developed a demo and internal evaluation suite using Streamlit; deployed via Hugging Face Spaces to facilitate rapid team-wide LLM iteration and testing"
+        ]
+      },
+      {
+        "company": "VISWAM AI",
+        "title": "AI Developer Intern",
+        "years": "May 2025- August 2025"
+      },
+      {
+        "company": "IIIT Raichur",
+        "title": "Website Developer",
+        "years": "2024-2025"
+      }
+    ],
+    "skills_analysis": [
+      {
+        "skill": "Python",
+        "confidence": 0.9
+      },
+      {
+        "skill": "Machine Learning",
+        "confidence": 0.7
+      },
+      {
+        "skill": "SQL",
+        "confidence": 0.6
+      },
+      {
+        "skill": "JavaScript",
+        "confidence": 0.75
+      },
+      {
+        "skill": "Django",
+        "confidence": 0.75
+      },
+      {
+        "skill": "C",
+        "confidence": 0.25
+      },
+      {
+        "skill": "C++",
+        "confidence": 0.75
+      },
+      {
+        "skill": "PostgreSQL",
+        "confidence": 0.25
+      },
+      {
+        "skill": "T-SQL",
+        "confidence": 0.25
+      },
+      {
+        "skill": "PyTorch",
+        "confidence": 0.25
+      },
+      {
+        "skill": "TensorFlow",
+        "confidence": 0.25
+      },
+      {
+        "skill": "scikit-learn",
+        "confidence": 0.25
+      },
+      {
+        "skill": "XGBoost",
+        "confidence": 0.2
+      },
+      {
+        "skill": "ONNX",
+        "confidence": 0.25
+      },
+      {
+        "skill": "GPT-4",
+        "confidence": 0.25
+      },
+      {
+        "skill": "BERT",
+        "confidence": 0.25
+      },
+      {
+        "skill": "T5",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Hugging Face Transformers",
+        "confidence": 0.25
+      },
+      {
+        "skill": "RAG",
+        "confidence": 0.25
+      },
+      {
+        "skill": "FAISS",
+        "confidence": 0.25
+      },
+      {
+        "skill": "LangGraph",
+        "confidence": 0.25
+      },
+      {
+        "skill": "BLEU",
+        "confidence": 0.25
+      },
+      {
+        "skill": "ROUGE",
+        "confidence": 0.25
+      },
+      {
+        "skill": "MLflow",
+        "confidence": 0.25
+      },
+      {
+        "skill": "FastAPI",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Flask",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Docker",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Git",
+        "confidence": 0.25
+      },
+      {
+        "skill": "GitHub Actions",
+        "confidence": 0.25
+      },
+      {
+        "skill": "dbt",
+        "confidence": 0.25
+      },
+      {
+        "skill": "AWS SageMaker",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Azure",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Databricks",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Blob Storage",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Snowflake",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Unix",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Linux",
+        "confidence": 0.25
+      },
+      {
+        "skill": "CLI",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Scripting",
+        "confidence": 0.25
+      },
+      {
+        "skill": "REST APIs",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Power BI",
+        "confidence": 0.25
+      },
+      {
+        "skill": "pandas",
+        "confidence": 0.25
+      },
+      {
+        "skill": "NumPy",
+        "confidence": 0.25
+      },
+      {
+        "skill": "seaborn",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Matplotlib",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Plotly",
+        "confidence": 0.25
+      },
+      {
+        "skill": "TypeScript",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Dynamic Programming",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Arrays",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Strings",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Math",
+        "confidence": 0.25
+      },
+      {
+        "skill": "Sorting",
+        "confidence": 0.25
+      }
+    ],
+    "projects": [
+      {
+        "title": "RAG Based Document Q&A Chatbot",
+        "description": "Built a semantic Q&A system using Retrieval-Augmented Generation (RAG) to extract contextual insights from PDF documents in real time.",
+        "technologies": [
+          "Python",
+          "Transformers",
+          "GPT-4",
+          "ChromaDB"
+        ]
+      }
+    ],
+    "online_activity": {
+      "linkedin": {
+        "person_id": "CAND001",
+        "headline": "Aspiring Cloud & AI/ML Engineer | Azure Certified (DP-900) \u2022 MLOps \u2022 GenAI | AI Developer Intern @ VISWAM AI | Pre-final Year, IIITR | Ex-PR Head",
+        "skills": [
+          "Python",
+          "Django",
+          "SQL",
+          "Machine Learning"
+        ],
+        "endorsements": {
+          "Python": 12,
+          "Django": 8,
+          "SQL": 6
+        },
+        "jobs": [
+          {
+            "company": "VISWAM AI",
+            "title": "AI Developer Intern",
+            "years": "May 2025- August 2025"
+          },
+          {
+            "company": "IIIT Raichur",
+            "title": "Website Developer",
+            "years": "2024-2025"
+          }
+        ]
+      },
+      "github": {
+        "person_id": "CAND001",
+        "username": "kvj-harsha",
+        "repos": 37,
+        "stars": 22,
+        "top_languages": [
+          "Python",
+          "JavaScript",
+          "C++",
+          "TypeScript"
+        ],
+        "recent_activity": [
+          "commit: feat: add candidate online activity tracking",
+          "PR: update: IIITR orders"
+        ]
+      },
+      "leetcode": {
+        "person_id": "CAND001",
+        "username": "cs23b1034",
+        "problems_solved": 216,
+        "contest_rating": 1500,
+        "strengths": [
+          "Dynamic Programming",
+          "Arrays",
+          "Strings",
+          "Math",
+          "Sorting"
+        ]
+      }
+    },
+    "career_summary": "Here is a 2-3 sentence recruiter-style summary of the candidate's career:\n\nHighly motivated and detail-oriented AI developer with hands-on experience in fine-tuning large language models, developing conversational assistants, and building innovative projects. Proven ability to work with cutting-edge technologies such as Transformers, GPT-4, and distributed compute clusters to drive impactful results. With a strong foundation in Python and web development, this candidate is poised to make a valuable contribution to a forward-thinking organization.",
+    "ai_job_comparison": "Based on the provided information, here's the analysis:\n\n**Overall Match Percentage:**\nTo calculate the overall match percentage, we'll consider the candidate's skills, work history, and projects in relation to the job description.\n\nThe candidate has 9 skills that match the required skills (Python, Machine Learning, SQL, JavaScript, Django, C++, scikit-learn) with a confidence level of 0.6 or higher. \n\nThere are 5 required skills and 5 preferred skills. The candidate matches 3 out of 5 required skills (Python, Machine Learning, SQL) and 2 out of 5 preferred skills (scikit-learn, C++). \n\nAssuming equal weightage for required and preferred skills, the match percentage can be calculated as:\n\n(3/5) * 0.6 (for required skills) + (2/5) * 0.4 (for preferred skills) = 0.6 * 0.6 + 0.4 * 0.4 = 0.52 or 52%\n\n**Key Strengths:**\n\n1. **Programming skills**: The candidate has a strong foundation in Python (0.9), JavaScript (0.75), Django (0.75), and C++ (0.75).\n2. **Machine Learning**: The candidate has experience in Machine Learning (0.7) and scikit-learn (0.25), which aligns with the job requirements.\n3. **Project experience**: The candidate has worked on projects like building a RAG-based document Q&A chatbot using Python, Transformers, and GPT-4.\n\n**Gaps to be addressed:**\n\n1. **Deep Learning**: Although the candidate has experience in Machine Learning, they lack strong expertise in Deep Learning (not listed in skills).\n2. **Data analysis libraries**: The candidate's confidence in Pandas (0.25), NumPy (0.25), and data visualization tools is relatively low.\n3. **Experience with PyTorch or TensorFlow**: The candidate's confidence in PyTorch (0.25) and TensorFlow (0.25) is low, which are preferred skills.\n\n**Role fit analysis:**\nThe candidate is a good fit for the AI/ML Intern role as they have a strong foundation in Python and Machine Learning, and have worked on projects that demonstrate their skills. However, they need to improve their expertise in Deep Learning, data analysis libraries, and PyTorch or TensorFlow to excel in the role. With guidance and support, the candidate can leverage their strengths and address their gaps to make a significant impact.",
+    "ai_insights": "## Analysis of Candidate Strengths, Risks, and Potential Role Fit\n\n### Candidate Overview\n\n- **Name:** K V Jaya Harsha\n- **Person ID:** CAND001\n- **Current Status:** Pre-final year student at IIIT Raichur, aspiring Cloud & AI/ML Engineer.\n\n### Strengths:\n\n1. **Technical Skills:** The candidate has a robust foundation in computer science and a wide range of technical skills including Python, Machine Learning, SQL, JavaScript, and experience with frameworks like Django, PyTorch, TensorFlow, and Hugging Face Transformers.\n\n2. **Experience:** Despite being a student, the candidate has relevant internship experience as an AI Developer Intern at Viswam.AI, where they worked on fine-tuning domain-specific LLMs, developed a conversational assistant, and created a demo and evaluation suite for LLM iteration.\n\n3. **Projects:** The candidate has worked on a RAG Based Document Q&A Chatbot, demonstrating their ability to build semantic Q&A systems.\n\n4. **Research Publications:** They have a publication related to deconvolutional of data-independent acquisition mass-spectrometry data.\n\n5. **Certifications & Endorsements:** The candidate is Azure certified (DP-900) and has endorsements on LinkedIn for Python, Django, and SQL.\n\n6. **GitHub & LeetCode Activity:** Active on GitHub with 37 repositories and 22 stars, and has solved 216 problems on LeetCode with a contest rating of 1500.\n\n### Risks:\n\n1. **Limited Work Experience:** The candidate's work experience is limited, with only 0.4 years in an AI Developer Intern role.\n\n2. **Education:** The candidate is still in their pre-final year, which might imply a lack of extensive real-world experience.\n\n### Potential Role Fit:\n\n- **Job ID:** JD001 - AI/ML Intern\n\n1. **Education Match:** The candidate's current education (B.Tech in Computer Science) matches the job requirements.\n\n2. **Skills Match:** The candidate possesses most of the required skills (Python, Machine Learning) and some of the preferred skills (PyTorch, TensorFlow).\n\n3. **Experience:** Although the candidate's experience is limited, their internship role at Viswam.AI and projects align well with the job responsibilities.\n\n4. **Responsibilities:** The candidate's previous responsibilities, such as building and evaluating machine learning models and data analysis, closely match the job responsibilities.\n\n### Conclusion:\n\nThe candidate, K V Jaya Harsha, shows significant potential for the AI/ML Intern role. Their technical skills, relevant experience, and projects demonstrate a strong foundation in AI/ML. While there are risks related to limited work experience and ongoing education, the candidate's proactive engagement in relevant projects and continuous learning (evidenced by LeetCode and GitHub activity) mitigate these risks. With proper guidance and support, the candidate could effectively contribute to building ML pipelines, developing predictive models, and performing data analysis.\n\n**Recommendation:** Consider inviting the candidate for an interview to further assess their problem-solving skills, understanding of AI/ML concepts, and cultural fit with the team.",
+    "job_info": {
+      "job_id": "JD001",
+      "title": "AI/ML Intern",
+      "department": "AI & Machine Learning",
+      "experience_required_years": 0,
+      "education": [
+        "B.Tech in Computer Science",
+        "B.Sc in Data Science"
+      ],
+      "skills_required": [
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn"
+      ],
+      "preferred_skills": [
+        "Deep Learning",
+        "PyTorch",
+        "TensorFlow",
+        "Data Visualization"
+      ],
+      "job_description": "Internship to assist in building ML pipelines, developing predictive models, and performing data analysis.",
+      "responsibilities": [
+        "Assist in data preprocessing and feature engineering",
+        "Build and evaluate machine learning models",
+        "Collaborate with senior ML engineers on research and development tasks"
+      ],
+      "location": "Remote / Hybrid"
+    }
+  },
+  "assessment": [
+    {
+      "title": "Minimum Window Substring",
+      "difficulty": "Medium",
+      "description": "Given two strings s and t of lengths m and n respectively, return the minimum window substring of s such that every character in t (including duplicates) is included in the window.",
+      "instructions": "Return the minimum window substring if it exists, otherwise return an empty string.",
+      "constraints": [
+        "1 <= m, n <= 105",
+        "s and t consist of uppercase and lowercase English letters."
+      ],
+      "examples": [
+        {
+          "input": {
+            "s": "ADOBECODEBANC",
+            "t": "ABC"
+          },
+          "output": "BANC"
+        },
+        {
+          "input": {
+            "s": "a",
+            "t": "aa"
+          },
+          "output": ""
+        }
+      ],
+      "options": {
+        "time_limit_min": 15,
+        "languages_allowed": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ]
+      }
+    },
+    {
+      "title": "3Sum",
+      "difficulty": "Medium",
+      "description": "Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0.",
+      "instructions": "You may return the solution in any order.",
+      "constraints": [
+        "0 <= nums.length <= 3000",
+        "-105 <= nums[i] <= 105"
+      ],
+      "examples": [
+        {
+          "input": {
+            "nums": [
+              -1,
+              0,
+              1,
+              2,
+              -1,
+              -4
+            ]
+          },
+          "output": "[[-1,-1,2],[-1,0,1]]"
+        },
+        {
+          "input": {
+            "nums": [
+              0,
+              1,
+              0
+            ]
+          },
+          "output": "[]"
+        }
+      ],
+      "options": {
+        "time_limit_min": 15,
+        "languages_allowed": [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript"
+        ]
+      }
+    },
+    {
+      "title": "Design a Simple ML Model",
+      "difficulty": "Hard",
+      "description": "Design a simple machine learning model to classify whether a person will buy a car based on their age and income.",
+      "instructions": "Assume you have a dataset with two features: age and income, and a target variable: purchased (1 if the person purchased a car, 0 otherwise). Implement a basic logistic regression model in Python using scikit-learn to predict the probability of a person buying a car.",
+      "constraints": [
+        "Use Python 3.x",
+        "Use scikit-learn library",
+        "Dataset will be provided in the input"
+      ],
+      "examples": [
+        {
+          "input": {
+            "dataset": [
+              {
+                "age": 25,
+                "income": 50000,
+                "purchased": 0
+              },
+              {
+                "age": 30,
+                "income": 60000,
+                "purchased": 1
+              },
+              {
+                "age": 35,
+                "income": 70000,
+                "purchased": 1
+              },
+              {
+                "age": 20,
+                "income": 40000,
+                "purchased": 0
+              }
+            ]
+          },
+          "output": {
+            "model": "LogisticRegression",
+            "accuracy": 1.0
+          }
+        }
+      ],
+      "options": {
+        "time_limit_min": 30,
+        "languages_allowed": [
+          "Python"
+        ]
+      }
+    }
+  ],
+  "behavioral_analysis": {
+    "person_id": "CAND001",
+    "soft_skill_analysis": {
+      "collaboration": "The candidate demonstrates ability to work collaboratively with a team, including facilitating communication between different teams and mentoring junior members.",
+      "problem_solving": "The candidate shows enjoyment in brainstorming solutions to complex problems, indicating a proactive and creative approach to problem-solving.",
+      "communication": "The candidate effectively facilitates communication between backend and frontend teams, ensuring deadlines are met and blockers are resolved."
+    },
+    "keywords": [
+      "collaboration",
+      "problem-solving",
+      "communication",
+      "mentoring",
+      "teamwork"
+    ],
+    "themes": [
+      "team collaboration",
+      "solution-oriented",
+      "effective communication"
+    ],
+    "high_level_insights": "The candidate exhibits strong behavioral strengths in collaboration, problem-solving, and communication, with a proactive approach to teamwork and mentoring.",
+    "bias_mitigation_protocol": {
+      "guidelines": [
+        "Consider multiple sources of information to validate candidate's soft skills.",
+        "Use standardized evaluation criteria to minimize subjective bias."
+      ]
+    }
+  },
+  "market_intelligence": {
+    "job_id": "JD001",
+    "role": "AI/ML Intern",
+    "location": "Remote / Hybrid",
+    "seniority": "Mid",
+    "compensation": {
+      "p25": 6.0,
+      "median": 9.0,
+      "p75": 10.0,
+      "sample_size": 4
+    },
+    "talent_trends": {
+      "total_openings": 50,
+      "avg_talent_supply_index": 0.65,
+      "hotspots": [
+        {
+          "location": "Remote / Hybrid",
+          "openings": 50
+        }
+      ]
+    },
+    "recommended_channels": [
+      {
+        "channel": "LinkedIn",
+        "effectiveness": 0.8
+      },
+      {
+        "channel": "GitHub",
+        "effectiveness": 0.7
+      },
+      {
+        "channel": "Kaggle",
+        "effectiveness": 0.6
+      },
+      {
+        "channel": "Referrals",
+        "effectiveness": 0.5
+      }
+    ],
+    "ai_summary": {
+      "job_id": "JD001",
+      "summary": "The market for AI/ML Interns is moderately competitive, with a median compensation of $9.0 LPA and 50 total openings. The talent supply index is 0.65, indicating a relatively balanced market. Remote/Hybrid locations have the most openings.",
+      "recommendations": [
+        "To attract top talent, consider offering a salary above $10.0 LPA (p75) to stay competitive.",
+        "Utilize LinkedIn (effectiveness: 0.8) and GitHub (effectiveness: 0.7) as primary sourcing channels, with Kaggle (effectiveness: 0.6) and Referrals (effectiveness: 0.5) as secondary channels."
+      ]
+    },
+    "updated_at": "2025-08-10"
+  }
+}
